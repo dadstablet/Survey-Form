@@ -1,0 +1,39 @@
+<DOCTYPE! html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>Survey Form</title>
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <h1 id="title">Survey!</h1>
+    <p id="description">Please fill this out to the best of your ability.</p>
+  <form id="survey-form">
+    <fieldset>
+      <label for="name" id="name-label">Name <input id="name" type="text" required placeholder="Josh" /></label>
+      <label for="email" id="email-label">Email <input id="email" type="email" required placeholder="josh@gmail.com"/></label>
+      <label for="number" id="number-label">Number <input id="number" type="number" min="0" max="10" placeholder="4" /></label>
+      <label>Select <select id="dropdown" name="referrer" />
+        <option value="">(choose one)</option>
+        <option value="1">Yes</option>
+        <option value="2">No</option>
+      </label>
+      </fieldset>
+      <fieldset>
+        <label for="choice-1"><input id="choice-1" type="radio" value="Choice 1" class="inline" name="choices" checked/> Choice 1</label>
+        <label for="choice-2"><input id="choice-2" type="radio" value="Choice 2" class="inline" name="choices" /> Choice 2</label>
+    </fieldset>
+    <fieldset>
+      <label>I like<input type="checkbox" value="I like"/></label>
+      <label>I really like<input type="checkbox" value="I really like" /></label>
+    </fieldset>
+    <fieldset>
+      <label for="comments">Additional Comments<textarea id="comments" cols="50" placeholder="put your comments here!"></textarea></label>
+    </fieldset>
+    <fieldset>
+      <input id="submit" type="submit" value="Submit" />
+    </fieldset>
+   </form>
+
+  </body>
+</html>
